@@ -1,16 +1,39 @@
-## Hi there 👋
+# Calcylab
 
-<!--
-**calcylab/calcylab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free Online Calculators for Finance, Health, Math, and Everyday Use.
 
-Here are some ideas to get you started:
+🌐 Website: https://calcylab.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Calculator Categories
+
+### Finance
+
+* Loan Calculator
+* EMI Calculator
+* Compound Interest Calculator
+* Mortgage Calculator
+
+### Health
+
+* BMI Calculator
+* Calorie Calculator
+* Body Fat Calculator
+
+### Mathematics
+
+* Percentage Calculator
+* Fraction Calculator
+* Scientific Calculator
+
+### Utility
+
+* Age Calculator
+* Date Calculator
+* Time Calculator
+* Unit Converter
+
+## About Calcylab
+
+Calcylab provides free, fast, and accurate online calculators designed to help students, professionals, businesses, and everyday users solve real-world problems.
+
+🔗 Visit: https://calcylab.com
